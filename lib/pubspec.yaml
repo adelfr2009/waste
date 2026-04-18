@@ -1,0 +1,33 @@
+name: my_app
+description: "تطبيق Reskala لجمع النفايات"
+
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  http: ^1.2.2
+  image_picker: ^1.1.2   # ← هذا السطر مهم جدًا
+  # حزم إضافية اختيارية لو حابة تضيفي الخريطة لاحقًا
+  # flutter_map: ^7.0.2
+  # latlong2: ^0.9.1
+
+  cupertino_icons: ^1.0.8
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+  flutter_lints: ^4.0.0
+
+flutter:
+  uses-material-design: true
+
+  # إذا عندك صور أو أيقونات أضيفيها هنا
+  # assets:
+  #   - assets/images/
